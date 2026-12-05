@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T11:26:26Z",
+  "updatedAt": "2026-12-05T11:30:59Z",
   "places": [
     {
       "id": "nyc",
@@ -64,8 +64,7 @@
         {"id": "hamptons-foster-beach", "name": {"en": "Foster Memorial Beach"}, "area": "Sag Harbor", "category": "hamptons", "type": "beach", "lat": 41.0143, "lon": -72.3262, "channel": {"name": "Hamptons.com", "url": "https://www.youtube.com/channel/UCp2wwvvhIxKlh44p7tH-s_w"}, "match": ["Foster Memorial Beach"], "videoId": "kZMMUcVXp38"},
         {"id": "hamptons-conscience-point", "name": {"en": "Conscience Point Marina 4K"}, "area": "Southampton", "category": "hamptons", "type": "port", "lat": 40.9338, "lon": -72.4183, "channel": {"name": "Hamptons.com", "url": "https://www.youtube.com/channel/UCp2wwvvhIxKlh44p7tH-s_w"}, "match": ["Conscience Point"], "videoId": "KcBk48n54O0"},
         {"id": "hamptons-shinnecock-dock", "name": {"en": "Shinnecock Fishing Dock", "fr": "Port de pêche de Shinnecock"}, "area": "Hampton Bays", "category": "hamptons", "type": "port", "lat": 40.8458, "lon": -72.481, "channel": {"name": "Hamptons Bay & Harbor Cams", "url": "https://www.youtube.com/channel/UCx7zzwIrKhGT3ybapASPXAQ"}, "match": ["Shinnecock Fishing Dock"], "videoId": "aXP358s9ngU"},
-        {"id": "hamptons-south-ferry", "name": {"en": "South Ferry", "fr": "Bac de South Ferry"}, "area": "Shelter Island", "category": "hamptons", "type": "port", "lat": 41.0478, "lon": -72.3167, "channel": {"name": "Hamptons Bay & Harbor Cams", "url": "https://www.youtube.com/channel/UCx7zzwIrKhGT3ybapASPXAQ"}, "match": ["South Ferry"], "videoId": "M7n9cyLo9aQ"},
-        {"id": "ec-parade_thanksgiving2026", "name": {"en": "Thanksgiving Parade"}, "area": "New York City", "category": "events", "type": "city", "lat": 40.7495, "lon": -73.98799, "source": "earthcam", "page": "https://www.earthcam.com/events/thanksgiving/2026/?cam=parade_thanksgiving2026", "cam": "parade_thanksgiving2026", "channel": {"name": "EarthCam", "url": "https://www.earthcam.com/events/thanksgiving/2026/?cam=parade_thanksgiving2026"}, "thumbnail": "https://static.earthcam.com/camshots/512x288/7e5254e066adf9dab35fe33310e4041d.jpg"}
+        {"id": "hamptons-south-ferry", "name": {"en": "South Ferry", "fr": "Bac de South Ferry"}, "area": "Shelter Island", "category": "hamptons", "type": "port", "lat": 41.0478, "lon": -72.3167, "channel": {"name": "Hamptons Bay & Harbor Cams", "url": "https://www.youtube.com/channel/UCx7zzwIrKhGT3ybapASPXAQ"}, "match": ["South Ferry"], "videoId": "M7n9cyLo9aQ"}
       ]
     },
     {

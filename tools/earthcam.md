@@ -14,4 +14,4 @@ Aucune.
 
 Caméras EarthCam de la rangée `events` hors ligne ou retirées de leur page.
 
-- **nyc** : `ec-parade_thanksgiving2026` Thanksgiving Parade (hors ligne, retirée au prochain passage si elle l'est encore) <!-- ec-parade_thanksgiving2026 | /events/thanksgiving/2026/ -->
+Aucune.
