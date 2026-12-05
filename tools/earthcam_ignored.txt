@@ -65,3 +65,5 @@ nasa_iss                                                     # florida : Planet 
 https://myearthcam.com/tomfournier                           # canada : Kingston Peninsula Princess Ferry (Saint John)
 http://www.abbeyroad.com/Crossing                            # england : Abbey Road Crossing Cam (London)
 https://www.earthcam.com/usa/newjersey/weehawken/  # nyc : Lincoln Harbor Cam (Weehawken, NJ), déjà au catalogue en direct YouTube
+bellechasse2  # louisiana : Belle Chasse Highway, east view, retirée du catalogue le 05/12/2026 (éteinte) ; sa page reste lue pour bellechasse1
+cntower2      # canada : CN Tower, west view, retirée du catalogue le 05/12/2026 (éteinte) ; sa page reste lue pour cntower1
