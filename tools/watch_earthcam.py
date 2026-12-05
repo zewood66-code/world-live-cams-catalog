@@ -8,9 +8,9 @@ soit sur une nouvelle page (/events/thanksgiving/2026/). Le script lit :
     allumées ou non) et des pages de WATCHED_PAGES.
 Une caméra allumée, absente du catalogue et de tools/earthcam_ignored.txt :
   - est ajoutée à la rangée `events` de sa destination si elle a l'air d'une caméra d'événement
-    (page déjà lue, adresse en /events/ ou mot de EVENT_WORDS dans son titre) et qu'elle a un flux ;
+    (page déjà lue, adresse en /events/ ou mot de EVENT_WORDS dans son titre) et que son flux répond ;
   - sinon, elle est seulement signalée dans tools/earthcam.md.
-Une caméra EarthCam de la rangée `events` coupée ou retirée de sa page est signalée, puis retirée
+Une caméra EarthCam de la rangée `events` coupée (cam_state, liveon ou flux), ou retirée de sa page, est signalée, puis retirée
 du catalogue si elle l'est encore au passage suivant (une panne passagère ne la fait pas disparaître).
 
 tools/earthcam.md ne porte pas d'heure : il ne change que quand ses listes changent. C'est aussi la
@@ -51,6 +51,7 @@ EVENT_WORDS = ["parade", "christmas", "xmas", "holiday", "tree lighting", "thank
                "nye", "countdown", "ball drop", "fireworks", "festival", "celebration", "mardi gras", "carnival",
                "marathon", "st. patrick", "fourth of july", "4th of july", "independence day", "eclipse", "launch"]
 EVENTS_ROW = "events"
+OFFLINE = "hors ligne"  # raison de refus d'event_camera : la caméra n'est pas signalée
 NEW_HEADING = "## Nouvelles caméras en ligne"
 ENDED_HEADING = "## Caméras d'événement coupées"
 DELAY = 1.0  # secondes entre deux requêtes, pour rester discret
@@ -94,7 +95,25 @@ def json_base(page_html):
 
 
 def is_online(details):
-    return str(details.get("cam_state")) == "1"
+    """Allumée selon la page. Les deux champs sont nécessaires : après la parade de Thanksgiving, la caméra
+    gardait cam_state 1 avec liveon false (l'appli la voit alors hors ligne), et des caméras éteintes ont
+    cam_state 0 avec liveon true."""
+    return str(details.get("cam_state")) == "1" and str(details.get("liveon")).lower() != "false"
+
+
+def stream_plays(details):
+    """Le flux HLS de la page répond (même vérification que l'appli : en-têtes EarthCam, adresse à jeton fraîche).
+    Le jeton expire vite : appeler juste après avoir lu la page."""
+    path = details.get("html5_streampath") or ""
+    if ".m3u8" not in path:
+        return False
+    request = urllib.request.Request((details.get("html5_streamingdomain") or "") + path, headers={
+        "User-Agent": UA, "Referer": "https://www.earthcam.com/", "Origin": "https://www.earthcam.com"})
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            return b"#EXTM3U" in response.read(4096)
+    except Exception:
+        return False
 
 
 def load_ignored(path):
@@ -202,7 +221,8 @@ def looks_like_event(cam):
     if cam["details"] is not None:
         return True
     title = cam["title"].lower()
-    return "/events/" in cam["url"] or any(word in title for word in EVENT_WORDS)
+    title = re.sub(r"\bholiday inn\b", "", title)  # hôtels de la chaîne, pas des fêtes
+    return "/events/" in cam["url"] or any(re.search(rf"\b{re.escape(word)}\b", title) for word in EVENT_WORDS)
 
 
 def event_camera(cam, catalog):
@@ -221,8 +241,8 @@ def event_camera(cam, catalog):
         details = cams.get(key)
         if details is None:
             return None, "caméra absente de sa page"
-    if not is_online(details) or ".m3u8" not in (details.get("html5_streampath") or ""):
-        return None, "pas de flux"
+    if not is_online(details) or not stream_plays(details):
+        return None, OFFLINE
     try:
         lat, lon = round(float(details["map_lat"]), 5), round(float(details["map_long"]), 5)
     except (KeyError, TypeError, ValueError):
@@ -272,6 +292,8 @@ def run(catalog, text, ignored, previous):
                 added.append(f"- **{cam['place']}** : [{camera['name']['en']}]({camera['page']}) "
                              f"(`{camera['id']}`, {camera['area']})")
                 continue
+            if reason == OFFLINE:
+                continue  # le répertoire la dit allumée, mais sa page et son flux disent le contraire
         line = (f"- **{cam['place']}** : [{clean(cam['title'])}]({cam['url']})"
                 + (f" ({clean(cam['city'])})" if cam["city"] else "")
                 + (f", non ajoutée : {reason}" if reason else "") + f" <!-- {key} | {cam['source']} -->")
@@ -288,8 +310,13 @@ def run(catalog, text, ignored, previous):
                 continue  # page en erreur : la ligne précédente est reprise plus bas
             details = page_cams[page].get(camera.get("cam"))
             if details is not None and is_online(details):
-                continue
-            reason = "absente de sa page" if details is None else "hors ligne"
+                # Page relue juste avant de tester le flux : le jeton du premier passage a pu expirer.
+                fresh = json_base(fetch(camera["page"], "https://www.earthcam.com/") or "") or {}
+                details = fresh.get(camera.get("cam"), details)
+                if is_online(details) and stream_plays(details):
+                    continue
+            reason = ("absente de sa page" if details is None else
+                      "hors ligne" if not is_online(details) else "flux injoignable")
             if (ENDED_HEADING, camera["id"]) in previous:
                 text = remove_camera(text, camera["id"])
                 place["cameras"].remove(camera)
