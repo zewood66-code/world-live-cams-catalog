@@ -10,6 +10,7 @@ Caméras allumées, absentes du catalogue et de `tools/earthcam_ignored.txt`, qu
 
 - **dc** : [Jellyfish Cam](https://www.earthcam.com/usa/maryland/baltimore/aquarium/?cam=jellyfish) (Baltimore, MD) <!-- jellyfish | répertoire US-MD -->
 - **dc** : [Tropical Fish Cam](https://www.earthcam.com/usa/maryland/baltimore/aquarium/?cam=coralreef) (Baltimore, MD) <!-- coralreef | répertoire US-MD -->
+- **florida** : [Fort Myers Riverfront Cam](https://www.earthcam.com/usa/florida/fortmyers/riverfront/) (Fort Myers, FL) <!-- https://www.earthcam.com/usa/florida/fortmyers/riverfront/ | répertoire US-FL -->
 
 ## Caméras d'événement coupées
 
