@@ -3,7 +3,7 @@
 Directs trouvés par la recherche YouTube quotidienne et absents du catalogue, par destination.
 À vérifier à la main (certains « 24/7 » rediffusent de vieilles images) avant de les ajouter à `catalog.json`.
 
-Dernière recherche : 2026-12-12T03:25:41Z
+Dernière recherche : 2026-12-13T08:37:22Z
 
 ## nyc
 
@@ -11,16 +11,15 @@ Dernière recherche : 2026-12-12T03:25:41Z
 - **AE Signage** : [Times Square: Duffy Square 4K View Live](https://www.youtube.com/watch?v=pv-2pVViNwc)
 - **Above the Hook** : [New York Harbor Live 24/7 / NYC Skyline & Ships from Sandy Hook Bay / Highlands Harbor Cam](https://www.youtube.com/watch?v=xIxvTSVeHGk)
 - **Brandon Remler Photo** : [Manhattan Livestream Camera West Village New York City](https://www.youtube.com/watch?v=CDEONENucM8)
-- **Brooklyn Waterfront Cams** : [🔴 NYC Live Cam — Brooklyn Bridge & Manhattan Bridge, East River 2026-12-11 5PM ET](https://www.youtube.com/watch?v=CPC2H5NjKv8)
+- **Brooklyn Waterfront Cams** : [🔴 NYC Live Cam — Brooklyn Bridge & Manhattan Bridge, East River 2026-12-13 2AM ET](https://www.youtube.com/watch?v=P4sCcZ_FSaY)
 - **Cam Nomad** : [🔴🅻🅸🆅🅴🔴Famous USA Cities Webcam Tour 🇺🇸🏙️Las Vegas NYC Miami🗺️Hollywood🌃24/7 Stream of American Life🚕](https://www.youtube.com/watch?v=pisk_b_LjBU)
+- **Copper Road Radio** : [WATCH LIVE: Rockefeller Center Christmas Tree 🎄 Christmas at New York City](https://www.youtube.com/watch?v=sALLzEt8pzo)
 - **EarthCam** : [EarthCam Live:  Herald Square (New York City)](https://www.youtube.com/watch?v=hWcg3CuCEYA)
 - **EarthCam** : [EarthCam Live:  Times Square Crossroads (New York City, NY)](https://www.youtube.com/watch?v=KHy_n-EMWY8)
 - **EarthCam** : [EarthCam Live:  Times Square North 4K](https://www.youtube.com/watch?v=ZxCeWQ3Lcig)
 - **RomNYC** : [🔴 NYC 24/7 Live Cam / Winter Sunsets, Weather & Midtown Manhattan View](https://www.youtube.com/watch?v=1k6N-KC--K4)
-- **Slow New York** : [🔴 LIVE: Sunset to Night Over Lower Manhattan / NYC Skyline Live from Brooklyn](https://www.youtube.com/watch?v=AxE10wagymk)
 - **St. George Tower** : [Live NYC Brooklyn Bridge, Lower Manhattan & New York Harbor Cam](https://www.youtube.com/watch?v=1kvGNR_A3DY)
 - **StreamTime Live** : [New York City Harbor, Brooklyn, New York / StreamTime LIVE](https://www.youtube.com/watch?v=l7b5RFAkKhY)
-- **The Surfers View** : [Manhattan Beach Cam and Surf Report](https://www.youtube.com/watch?v=tBEIYdw1HeM)
 - **Volcoholics - Wild Horizons** : [🔴 Bryant Park LIVE 24/7 ⛸️ NYC Ice Skating Cam / Winter Village New York](https://www.youtube.com/watch?v=JkkMj6V2IJg)
 - **Walkable Life** : [🔥🗽 Feels like SUMMER in NYC / Explore Manhattan](https://www.youtube.com/watch?v=9GMgeAnfj1U)
 - **ms36K** : [🔴 NYC Live Stream 24/7  New York City Live Cams / Times Square, Brooklyn Bridge Sunrises and Sunsets](https://www.youtube.com/watch?v=dD5BV_lH-0w)
@@ -38,15 +37,14 @@ Dernière recherche : 2026-12-12T03:25:41Z
 - **Cam Nomad** : [🔴🅻🅸🆅🅴🔴Famous USA Cities Webcam Tour 🇺🇸🏙️Las Vegas NYC Miami🗺️Hollywood🌃24/7 Stream of American Life🚕](https://www.youtube.com/watch?v=pisk_b_LjBU)
 - **City of Las Vegas TV** : [Las Vegas Civic Center Roof Cam- Live](https://www.youtube.com/watch?v=9qlzfZ8oT-o)
 - **SouthWest RailCams** : [Las Vegas, NM / BNSF Raton Sub MP 770 - PTZ / SouthWest RailCams LIVE](https://www.youtube.com/watch?v=ZaPt2niVJyY)
+- **Window 2 Vegas** : [Las Vegas Sphere LIVE 🤠 Saturday Night on the Strip / NFR Finals Night 2026](https://www.youtube.com/watch?v=hlENdPKibK0)
 
 ## florida
 
-- **Beach TV - Panama City Beach** : [Panama City Beach LIVE 🌊 Sharky's Beachfront Deck Cam / Florida](https://www.youtube.com/watch?v=jBdC__5cEjs)
 - **Clearwater Beach Live Cams** : [The Edge Hotel Clearwater Beach](https://www.youtube.com/watch?v=V7sUbjD_e3I)
 - **Earth Watch Live** : [Sunny Isles Beach - Miami, Florida - Live Cam](https://www.youtube.com/watch?v=H91O7OQudcc)
 - **Elbo Room (Home of ElboTV)** : [🎸 BandCam LIVE 🔴 Elbo Room Dance Floor & Bands / Fort Lauderdale / Free on ElboTV.com](https://www.youtube.com/watch?v=YWs0HMRVCBY)
 - **Florida Live** : [🔴Sharky's Beachfront Restaurant - Panama City Beach,  Florida - Live Cam](https://www.youtube.com/watch?v=EYs8y8gOwf0)
-- **Joseph Shenouda** : [🔴 LIVE: Beautiful Destin Beach Cam / Emerald Coast, Florida](https://www.youtube.com/watch?v=2i12Vv2iWWs)
 - **PTZtv** : [LIVE - Scenic Cameras - Florida, Bahamas, Caribbean Islands and more. Even Alaska!](https://www.youtube.com/watch?v=y0XPkjM9-P4)
 - **Progressive Integrated Marketing Communications** : [Live Duval Street, Key West, Florida - outside Sloppy Joe's Bar](https://www.youtube.com/watch?v=GYEdeLtxz6c)
 - **SatelliteBeachLive** : [🔴 LIVE Florida Webcams: Relaxing Canal Views, Sky Views and Sounds 24/7](https://www.youtube.com/watch?v=6B3Dpn1TuNQ)
@@ -57,19 +55,21 @@ Dernière recherche : 2026-12-12T03:25:41Z
 - **EarthCam** : [EarthCam Live: New Orleans Balcony View](https://www.youtube.com/watch?v=QxFFjXu_zqs)
 - **EarthCam** : [EarthCam Live: New Orleans Street View](https://www.youtube.com/watch?v=xqdukYhcGEU)
 - **New Orleans Live Frequencies** : [🔴 NEW ORLEANS LIVE CAM / BOURBON STREET / CITY LOFI VIBES 24/7](https://www.youtube.com/watch?v=uPLNeE0L8VE)
+- **WWLTV** : [Live Bourbon Street Camera from New Orleans](https://www.youtube.com/watch?v=Navcs5YjS0E)
 
 ## england
 
 - **Aspects Holidays** : [Live webcam of St Ives Harbour in Cornwall, UK.](https://www.youtube.com/watch?v=T83mKGf_c3k)
+- **Beach Life Cams** : [OTC Watersports Portland Harbour (UK) Live Webcam](https://www.youtube.com/watch?v=T1XepttGILw)
 - **Beach Life Cams** : [Tower Bridge Live Webcam, London / View from The Harpy Houseboat](https://www.youtube.com/watch?v=83sCcioKwWk)
 - **Cam Nomad** : [🌅🅻🅸🆅🅴🌅Cornwall Coast Webcams Tour🌊Harbour & Beach🌪️England 🇬🇧 Waves🌬️Wind Ives,Marazion](https://www.youtube.com/watch?v=9RuV9Cc-LSA)
 - **Cam Nomad** : [🌍🅻🅸🆅🅴🌍Worldwide Webcam Tour📸Watch 500 Random Cams From All Around the World🗺️London Paris Sydnei🌠](https://www.youtube.com/watch?v=xeQJBMx2abw)
 - **Cam Nomad** : [👑🅻🅸🆅🅴👑United Kingdom Seaside Webcams Tour🏖️Wales Cornwall Shores🌅England👑British Coast](https://www.youtube.com/watch?v=K2gBg7jjhIc)
+- **Coast Cams** : [Teignmouth Webcam - Salty Cottage Cam - Back Beach Cam](https://www.youtube.com/watch?v=O5weUpesXfc)
 - **Dorset Council UK** : [Bridport Harbour (West Bay)](https://www.youtube.com/watch?v=KoB32C-liwI)
-- **Dorset Council UK** : [Lyme Regis Harbour](https://www.youtube.com/watch?v=rulGLEdCHZU)
 - **EarthCam** : [EarthCam Live:  Abbey Road Crossing (London, England)](https://www.youtube.com/watch?v=zMCea32gpmg)
+- **English Lakes Hotels, Resorts & Venues** : [Live Webcam from Low Wood Bay Resort & Spa — Lake Windermere, UK](https://www.youtube.com/watch?v=MK6MjpRLPWs)
 - **Haven Sports** : [Live Broad Haven Beach Pembrokeshire Webcam](https://www.youtube.com/watch?v=tkpmcVQroqs)
-- **Isle of Wight** : [🔴 Cowes Floating Bridge 4K Camera / Yachting & Chain Ferry / River Medina / Isle of Wight Webcams UK](https://www.youtube.com/watch?v=8lbAbc2REyQ)
 - **Isle of Wight** : [🔴 East Cowes Ferry 4K Camera / Yachting, Boat & Red Funnel / River Medina / Isle of Wight Webcams UK](https://www.youtube.com/watch?v=TclYzYP42Vw)
 - **Isle of Wight** : [🔴 Sandown Camera / Beach & Esplanade / Isle of Wight Webcams UK LIVE](https://www.youtube.com/watch?v=I0A2zRu1R0Q)
 - **Isle of Wight** : [🔴 Solent View 4K Camera / Ryde, Portsmouth & Southsea / Isle of Wight Webcams UK LIVE / All Saints](https://www.youtube.com/watch?v=N6pEg-_P52g)
@@ -77,9 +77,9 @@ Dernière recherche : 2026-12-12T03:25:41Z
 - **Ozolio Plus** : [St Ives Harbour Live Cam / Cornwall, England](https://www.youtube.com/watch?v=Iu5zg5iqVmw)
 - **Railcam** : [Isle Of Wight, Ryde Pier & Solent Scenic Cam / Railcam UK](https://www.youtube.com/watch?v=R1P9v9bEtuk)
 - **Railcam** : [Railcam UK Sampler Stream](https://www.youtube.com/watch?v=ZC7HiaMkmlU)
-- **Railcam** : [York ROC Camera No.1, Yorkshire UK - in Partnership with Network Rail / Railcam LIVE](https://www.youtube.com/watch?v=LMUz_1hJOiM)
 - **Railcam Live2** : [Teign Estuary Cam @ Teignmouth - Railcam UK](https://www.youtube.com/watch?v=p3PWe3tIDDM)
 - **RailcamLive - WSR ** : [WSR - Bishops Lydeard, West Somerset Railway, Somerset UK / Railcam LIVE](https://www.youtube.com/watch?v=rSDPkfCzqnA)
+- **Seaton Tramway** : [Colyford Station Camera, Seaton Tramway, Devon UK / Railcam LIVE & Seaton Tramway](https://www.youtube.com/watch?v=7x4D0qmUkLg)
 - **Techandtrains101** : [🔴 London Underground First Person Journey 24/7 Livestream! 🚇](https://www.youtube.com/watch?v=gzV7uUxwgwI)
 - **West Dorset Leisure Holidays** : [Live webcam at Seatown Beach in Dorset, looking East towards the Doghouse Hills and Portland](https://www.youtube.com/watch?v=Tm61mTbU0vA)
 
@@ -87,7 +87,6 @@ Dernière recherche : 2026-12-12T03:25:41Z
 
 - **EarthCam** : [EarthCam Live: Dublin, Ireland](https://www.youtube.com/watch?v=3nyPER2kzqk)
 - **LivefromIreland - Live Streaming Webcams** : [Collins Avenue Dublin Ireland Live Webcam](https://www.youtube.com/watch?v=2UYUFoxWWIc)
-- **LivefromIreland - Live Streaming Webcams** : [Live Webcam Cabra Dublin Ireland (Facing Nth West)](https://www.youtube.com/watch?v=LIOtlT6K-OE)
 - **LivefromIreland - Live Streaming Webcams** : [Mountjoy Street Live Webcam Dublin Ireland](https://www.youtube.com/watch?v=h5rt6oSZOak)
 - **LivefromIreland - Live Streaming Webcams** : [The Paddocks Riding Centre Live Webcam Dublin Ireland.](https://www.youtube.com/watch?v=M1t4rRSv_YM)
 - **Pablo Foxfeeder** : [Foxheaven Dublin Ireland Livestream](https://www.youtube.com/watch?v=Wy57MoUa3Ac)
@@ -103,13 +102,13 @@ Dernière recherche : 2026-12-12T03:25:41Z
 - **Golfe du Morbihan Vannes Tourisme** : [Webcam en direct du port de Vannes](https://www.youtube.com/watch?v=dXckWr5B8f8)
 - **PARIS TV** : [Sacré-Cœur de Montmartre - Live Webcam 24/7 / PARIS TV](https://www.youtube.com/watch?v=-xzg3wujOVM)
 - **Peripherique Nord** : [Périphérique Nord - Porte de la Pape](https://www.youtube.com/watch?v=z545k7Tcb5o)
+- **Skiinfo France** : [30 cm de neige fraîche à Obertauern · SkiInfo en direct : webcams des stations 24 h/24](https://www.youtube.com/watch?v=AV75uAQZ4Wk)
+- **The Real Samui Webcam** : [🔴 Hush Bar / Soi Green Mango / Chaweng / Koh Samui / Thailand / Live Street Webcam](https://www.youtube.com/watch?v=DwKCna1mumk)
 - **Ville d'Athis-Mons** : [🔴 EN DIRECT 24H/24 / Webcam d'Athis-Mons – Place de l'Hôtel de Ville, près de Paris](https://www.youtube.com/watch?v=sr3VMDzgZoc)
-- **WEBCAMS ONLINE** : [Live Webcam Playas de Albufeira 🏖️ Hotel Sol e Mar ☀️ Albufeira ☀️ Algarve ☀️ Portugal 🌎 🅻🅸🆅🅴](https://www.youtube.com/watch?v=GeQVAs9N490)
 - **WebCam NL** : [WebCam.NL / Charme.NL / live ultraHD camera. (4K)](https://www.youtube.com/watch?v=pOL0u6K4wLI)
 - **Webcams Touristiques** : [🔴 WEBCAM PORTO-VECCHIO EN DIRECT – BASTION DE FRANCE, CITADELLE & GOLFE / CORSE LIVE 24H/24 🏰🇨🇵](https://www.youtube.com/watch?v=D4ymOXDT2Xw)
-- **Webcams-Méditerranée-Var** : [🔴 WEBCAM HYÈRES EN DIRECT – LES ESTAGNETS, ALMANARRE & GIENS / MÉDITERRANÉE LIVE 🌊☀️🏄](https://www.youtube.com/watch?v=j-4yLN5J-jU)
-- **Webcams-Méditerranée-Var** : [🔴 WEBCAM HYÈRES EN DIRECT – PORT SAINT-PIERRE, ÎLES D’OR & MÉDITERRANÉE / LIVE ⚓🌊☀️](https://www.youtube.com/watch?v=pynpgT_4ST4)
-- **🔴 Les webcams de la Baie du Mont-Saint-Michel** : [🌊 PIROU EN DIRECT – Webcam LIVE plage, mer & météo dans le Cotentin](https://www.youtube.com/watch?v=TD3d2bACEUM)
+- **meteo365es** : [LIVE: Benidorm Webcam  🌊☀️ Playa de Levante / Real-Time Weather & Sea View / Weather by meteo365.es](https://www.youtube.com/watch?v=7i5qu1dotFY)
+- **🔴  Les Webcams du Nord de la France** : [🔴 WEBCAM AMIENS EN DIRECT – TOUR PERRET VUE EST, MÉTÉO & PANORAMA / LIVE 🏙️🌦️](https://www.youtube.com/watch?v=Gikr7x3bXMU)
 - **🔴 Les webcams de la Baie du Mont-Saint-Michel** : [🌊 Webcam Jullouville en direct – Côte Normande / Vision-Environnement](https://www.youtube.com/watch?v=M0ZsxlSyBVE)
 - **🔴 Vision-Environnement - Webcams LIVE** : [Webcam Brest - Hôtel de Ville](https://www.youtube.com/watch?v=SZmbvyfbPbg)
 - **🔴 Vision-Environnement - Webcams LIVE** : [Webcam Fécamp](https://www.youtube.com/watch?v=30hMtF2swvE)
@@ -131,6 +130,8 @@ Dernière recherche : 2026-12-12T03:25:41Z
 
 - **EL-SAFE** : [🎥 Limanowa Rynek – Kamera na żywo 24/7 / Pogoda, wydarzenia, widok z centrum miasta.](https://www.youtube.com/watch?v=rfsuCfzVFjk)
 - **KANAŁ 10** : [(NA ŻYWO) Sępólno Krajeńskie - widok na Plac Wolności](https://www.youtube.com/watch?v=SStToZT6X8Q)
+- **Rondo Blacharzy Suwałki | CAM-TECH** : [🔴 Na żywo! Suwałki – Rondo Blacharzy Suwalskich. Kamera online.](https://www.youtube.com/watch?v=qVFjcZGxF_I)
+- **Solińskie ptaki i inne zwierzaki** : [Solińskie ptaki i inne zwierzaki – karmnik na żywo Bieszczady, Jezioro Solińskie, Polańczyk (FullHD)](https://www.youtube.com/watch?v=GRsXQaKFDyI)
 - **Transmi TO** : [🔴 POLAŃCZYK i SOLINA NA ŻYWO! 🌊 Obrotowa kamera LIVE – Jezioro Solińskie, Bieszczady](https://www.youtube.com/watch?v=fo6tiOKSKvE)
 - **WebCamera.pl** : [🔴 50 najpiękniejszych plaż w Polsce NA ŻYWO (Sopot, Kołobrzeg, Gdańsk i więcej) WebCamera.pl](https://www.youtube.com/watch?v=uxC7Gf0_MwM)
 - **WebCamera.pl** : [🔴 Kamery pogodowe z Polski NA ŻYWO (Morze, Miasta, Góry, Jeziora i Pogoda) WebCamera.pl](https://www.youtube.com/watch?v=VMEUih3Vies)
@@ -140,7 +141,6 @@ Dernière recherche : 2026-12-12T03:25:41Z
 ## norway
 
 - **Earth Now** : [🔴 Norway Now (24/7 Live Cameras)](https://www.youtube.com/watch?v=xYqhMHETOgI)
-- **Hovden turistinfo** : [Hovden Alpinsenter - Live Webcam, Norway](https://www.youtube.com/watch?v=2MVLqhkktyE)
 - **Live Norway** : [Port og Nordfjordeid](https://www.youtube.com/watch?v=jPwf4_MVpuE)
 - **Norway Live** : [Norway LIVE TV](https://www.youtube.com/watch?v=YMAJlXoffUs)
 - **Norway Live - Kanal 3** : [Tromsø Alpinpark LIVE](https://www.youtube.com/watch?v=1ftSSTI9JFA)
