@@ -16,4 +16,4 @@ Caméras allumées, absentes du catalogue et de `tools/earthcam_ignored.txt`, qu
 
 Caméras EarthCam de la rangée `events` hors ligne ou retirées de leur page.
 
-Aucune.
+- **nyc** : `ec-earthcamhq_yuleglobe` Yule Globe Cam (hors ligne, retirée au prochain passage si elle l'est encore) <!-- ec-earthcamhq_yuleglobe | /events/christmascams/ -->
