@@ -8,7 +8,6 @@ seules ; ajouts, retraits et nouvelles lignes sont signalés sur l'issue « Cam�
 
 Caméras allumées, absentes du catalogue et de `tools/earthcam_ignored.txt`, que le script n'a pas ajoutées (pas l'air d'un événement, ou pas de flux ni de coordonnées). À ajouter à la main avec le formulaire « Ajouter une caméra », ou à écarter en mettant leur identifiant (le texte entre `<!--` et `|`) dans `tools/earthcam_ignored.txt`.
 
-- **nyc** : [New Years in Times Square](https://www.earthcam.com/newyears/ts/?cam=tsevent1_ny2027) (New York City, NY) <!-- tsevent1_ny2027 | répertoire US-NY -->
 - **florida** : [Duval Street Cam](https://www.earthcam.com/usa/florida/keywest/) (Key West, FL) <!-- https://www.earthcam.com/usa/florida/keywest/ | répertoire US-FL -->
 - **florida** : [Fort Myers Riverfront Cam](https://www.earthcam.com/usa/florida/fortmyers/riverfront/) (Fort Myers, FL) <!-- https://www.earthcam.com/usa/florida/fortmyers/riverfront/ | répertoire US-FL -->
 - **florida** : [Naples Beach Cam](https://www.earthcam.com/usa/florida/naples/beach/) (Naples, FL) <!-- https://www.earthcam.com/usa/florida/naples/beach/ | répertoire US-FL -->
@@ -17,4 +16,4 @@ Caméras allumées, absentes du catalogue et de `tools/earthcam_ignored.txt`, qu
 
 Caméras EarthCam de la rangée `events` hors ligne ou retirées de leur page.
 
-Aucune.
+- **nyc** : `ec-broadcast1_ny2027` New Year's Broadcast (hors ligne, retirée au prochain passage si elle l'est encore) <!-- ec-broadcast1_ny2027 | /newyears/ts/ -->
