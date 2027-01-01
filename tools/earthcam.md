@@ -16,4 +16,4 @@ Caméras allumées, absentes du catalogue et de `tools/earthcam_ignored.txt`, qu
 
 Caméras EarthCam de la rangée `events` hors ligne ou retirées de leur page.
 
-- **nyc** : `ec-broadcast1_ny2027` New Year's Broadcast (hors ligne, retirée au prochain passage si elle l'est encore) <!-- ec-broadcast1_ny2027 | /newyears/ts/ -->
+Aucune.
